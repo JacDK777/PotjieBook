@@ -56,7 +56,7 @@ Photos: `docs/pots/`. To get an exact 8B size, fill it with a 1-litre jug to abo
 ## Where the data lives
 - **Claude artifact:** recipes live in the artifact's database (`recipes` collection), and photos in its asset store.
 - **Phone app:** recipes and photos live in the phone's browser storage (IndexedDB database `potjiebook`, with stores `recipes`, `photos` and `meta`). Photo ids start with `local-`. It adds each recipe listed in `data/recipes/index.json` once (tracked in `meta.seededIds`).
-- Neither is stored in this repo automatically. `data/recipes/*.json` is an export of the Claude recipes as of 14 November 2026. `recipes/*.md` are readable copies.
+- Neither is stored in this repo automatically. `data/recipes/*.json` is an export of the Claude recipes as of 26 December 2026. `recipes/*.md` are readable copies.
 - A phone backup file is JSON: `{app:"PotjieBook", version:1, exportedAt, recipes:[{id, ...recipe}], photos:{id: dataURL}}`. *Load backup or recipe* also takes one recipe or a list of recipes.
 - Changes in this repo don't update the Claude app. They reach the phone app when merged to `main` (bump `VERSION` in `sw.js`).
 
@@ -115,3 +115,4 @@ Sources: [Drizzle and Dip](https://drizzleanddip.com/?p=11840), [Daily Maverick]
 14. Phone app: new recipes in the repo now reach phones where the app is already installed, without overwriting recipes changed or deleted on the phone
 15. Kiekie: confirmed the Claude Android app blocks camera and gallery; added the "Die kamera wil nie oopmaak nie" message with workarounds
 16. Handover pack in `project/` and `CLAUDE.md`, for setting PotjieBook up as a Claude Project or in Claude Code
+17. Ma Maki se See-riously Lekker Potjie added (seafood potjie), copied from the Claude app

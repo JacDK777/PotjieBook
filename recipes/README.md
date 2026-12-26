@@ -6,3 +6,4 @@ Readable copies of the recipes in PotjieBook. The raw data the app uses is in `d
 - [Oxtail Potjie with Red Wine](example-oxtail.md) (example)
 - [Simple Potbrood](example-potbrood.md) (example)
 - [Greek Mint Chicken Sosaties](greek-mint-chicken-sosaties.md)
+- [Ma Maki se See-riously Lekker Potjie](ma-maki-see-riously-lekker-potjie.md)

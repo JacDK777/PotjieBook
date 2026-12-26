@@ -29,13 +29,14 @@ A personal South African cookbook app, mostly for potjiekos, built with Claude f
 
 The Claude artifact and the phone app **do not sync**. The Claude artifact is the main book.
 
-## 3. Current state (18 November 2026)
+## 3. Current state (26 December 2026)
 
 **Recipes in the book**
 1. **Bietjie Lam Groente**: the house lamb potjie. Falkirk 8B, feeds 6–8, about 2½ h. "Lam" means both lamb and lazy.
 2. **Greek Mint Chicken Sosaties**: braai, 12 sosaties for 6 people, with a 4 / 6 / 12 / 24 size dropdown. Half the marinade is kept back as the sauce.
-3. **Oxtail Potjie with Red Wine**: an example recipe from the first build.
-4. **Simple Potbrood**: an example recipe from the first build.
+3. **Ma Maki se See-riously Lekker Potjie**: seafood potjie with yellowtail, calamari, prawns and crabsticks in a white cheese sauce. Falkirk 8B, feeds 8–10, about 1¼ h.
+4. **Oxtail Potjie with Red Wine**: an example recipe from the first build.
+5. **Simple Potbrood**: an example recipe from the first build.
 
 Full recipes are in `RECIPES.md`.
 
