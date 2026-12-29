@@ -25,7 +25,7 @@ A personal South African cookbook app, mostly for potjiekos, built with Claude f
 |---|---|---|
 | Live app (the main recipe book) | Claude artifact: https://claude.ai/artifact/8kwkRckH34jfP8URVAcLBq | Private to the owner. Recipes are in its database, photos in its asset store. |
 | Code, docs and recipe backups | GitHub: `JacDK777/PotjieBook` (private) | `index.html` is the app. `project/` holds this handover pack. |
-| Installable phone app (PWA) | GitHub Pages: https://jacdk777.github.io/PotjieBook/ | Built by a Claude Code session. Keeps its own separate book on the phone. Works only once Pages is switched on (see section 5). |
+| Installable phone app (PWA) | GitHub Pages: https://jacdk777.github.io/PotjieBook/ | Built by a Claude Code session. Keeps its own separate book on the phone. |
 
 The Claude artifact and the phone app **do not sync**. The Claude artifact is the main book.
 
@@ -64,7 +64,7 @@ Full recipes are in `RECIPES.md`.
 | 2 | **Measure the Falkirk 8B.** Fill it with a 1-litre jug to about 2 cm below the rim and count. | Waiting on the user. Then update `POT_INFO` in the app. |
 | 3 | **Example recipes** (oxtail, potbrood): switch them to the user's pots, or delete them? | Asked, never answered. |
 | 4 | **Size dropdown for Bietjie Lam Groente?** | Offered, never answered. |
-| 5 | **GitHub Pages** must be switched on once (repo Settings → Pages → Source: GitHub Actions) before the phone app link works. | Unknown whether done. |
+| 5 | **GitHub Pages** must be switched on once (repo Settings → Pages → Source: GitHub Actions) before the phone app link works. | Done. Checked on 29 December 2026: the phone app is live. |
 | 6 | **Phone app installed before 14 November** keeps its old copy of Bietjie Lam Groente (without the mushroom and butternut changes). | Edit it on the phone, or delete it there so the repo version is added again. |
 | 7 | **Claude memory is off** for this account, so a new chat won't know any of this unless these files are in a Project or pasted in. | Hence this handover pack. |
 

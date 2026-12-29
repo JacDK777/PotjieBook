@@ -27,7 +27,7 @@ A South African potjiekos cookbook app, built with Claude.
 The two keep separate books. To move recipes from the Claude version to the phone, export them to `data/recipes/` (as was done on 25 October 2026) and load the file with *Load backup or recipe*.
 
 ### Put it on your phone
-1. On GitHub, open **Settings → Pages** and set **Source** to **GitHub Actions** (one time only).
+1. On GitHub, open **Settings → Pages** and set **Source** to **GitHub Actions** (one time only, already done for this repo).
 2. Merge to `main`. The *Publish PotjieBook* workflow puts the app at `https://jacdk777.github.io/PotjieBook/`.
 3. Open that link on the phone:
    - **Android (Chrome):** tap *Install PotjieBook* under Backup, or ⋮ → *Install app*
@@ -53,4 +53,4 @@ Then open http://localhost:8000. Opening `index.html` straight from disk won't l
 - `docs/pots/`: photos of the Falkirk 8B and No. 3 pots
 
 Live app (Claude): https://claude.ai/artifact/8kwkRckH34jfP8URVAcLBq
-Phone app: https://jacdk777.github.io/PotjieBook/ (once Pages is switched on)
+Phone app: https://jacdk777.github.io/PotjieBook/
