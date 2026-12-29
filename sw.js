@@ -12,7 +12,9 @@ const SHELL = [
   "data/recipes/index.json",
   "data/recipes/lamb-potjie-chunky-veg.json",
   "data/recipes/example-oxtail.json",
-  "data/recipes/example-potbrood.json"
+  "data/recipes/example-potbrood.json",
+  "data/recipes/greek-mint-chicken-sosaties.json",
+  "data/recipes/ma-maki-see-riously-lekker-potjie.json"
 ];
 
 self.addEventListener("install", e => {
