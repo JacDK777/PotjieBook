@@ -19,7 +19,7 @@ They don't sync. Both copies share the same recipe screens. The repo's `index.ht
 
 ### The repo (`JacDK777/PotjieBook`, private)
 - `index.html`: the app (PWA version)
-- `sw.js`: service worker. **Bump `VERSION`** (currently `potjiebook-v4`) whenever `index.html` or shipped recipes change, or installed phones keep the old files.
+- `sw.js`: service worker. **Bump `VERSION`** (currently `potjiebook-v5`) whenever `index.html` or shipped recipes change, or installed phones keep the old files.
 - `manifest.webmanifest`, `icons/`: what makes it installable
 - `.github/workflows/pages.yml`: publishes to GitHub Pages on merge to `main`
 - `data/recipes/*.json`: recipe exports. `index.json` lists those the phone app adds. Each id is added once per phone (tracked in `meta.seededIds`), so phone edits and deletes are kept.

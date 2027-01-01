@@ -116,3 +116,4 @@ Sources: [Drizzle and Dip](https://drizzleanddip.com/?p=11840), [Daily Maverick]
 15. Kiekie: confirmed the Claude Android app blocks camera and gallery; added the "Die kamera wil nie oopmaak nie" message with workarounds
 16. Handover pack in `project/` and `CLAUDE.md`, for setting PotjieBook up as a Claude Project or in Claude Code
 17. Ma Maki se See-riously Lekker Potjie added (seafood potjie), copied from the Claude app
+18. Viet Nam-Nom-Nom Potjie added (vegan Vietnamese coconut curry potjie)
