@@ -1,6 +1,6 @@
 // PotjieBook service worker: keeps the app working at the fire with no signal.
 // Bump VERSION whenever index.html or the shipped recipes change.
-const VERSION = "potjiebook-v4";
+const VERSION = "potjiebook-v5";
 const SHELL = [
   "./",
   "index.html",
@@ -14,7 +14,8 @@ const SHELL = [
   "data/recipes/example-oxtail.json",
   "data/recipes/example-potbrood.json",
   "data/recipes/greek-mint-chicken-sosaties.json",
-  "data/recipes/ma-maki-see-riously-lekker-potjie.json"
+  "data/recipes/ma-maki-see-riously-lekker-potjie.json",
+  "data/recipes/viet-nam-nam-potjie.json"
 ];
 
 self.addEventListener("install", e => {

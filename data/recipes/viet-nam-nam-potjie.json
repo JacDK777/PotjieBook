@@ -1,0 +1,91 @@
+{
+  "example": false,
+  "heat": "Low coals",
+  "hours": "1¼",
+  "kind": "Potjie",
+  "layers": [
+    {
+      "items": [
+        "3 Tbsp cooking oil",
+        "2 onions, sliced",
+        "250 g brown mushrooms (1 pack), sliced",
+        "5 garlic cloves, finely chopped",
+        "30 g fresh ginger, grated",
+        "4 lemongrass stalks, bruised and cut in half",
+        "4 Tbsp mild curry powder (gluten free)"
+      ],
+      "label": "Flavour base (bottom)"
+    },
+    {
+      "items": [
+        "500 g potatoes, in 4 cm chunks",
+        "4 carrots, in thick chunks"
+      ],
+      "label": "Potatoes and carrots"
+    },
+    {
+      "items": [
+        "600 g orange sweet potato, in 5 cm chunks"
+      ],
+      "label": "Sweet potato"
+    },
+    {
+      "items": [
+        "1 large brinjal, in 4 cm chunks"
+      ],
+      "label": "Brinjal"
+    },
+    {
+      "items": [
+        "2 × 400 ml tins coconut milk",
+        "500 ml vegetable stock (vegan and gluten free)",
+        "2 Tbsp gluten free soy sauce",
+        "2 Tbsp brown sugar",
+        "1 tsp salt"
+      ],
+      "label": "Coconut sauce"
+    },
+    {
+      "items": [
+        "250 g brown mushrooms (1 pack), whole",
+        "200 g green beans, topped and halved"
+      ],
+      "label": "Late (top)"
+    },
+    {
+      "items": [
+        "Juice of 2 limes",
+        "30 g fresh coriander, chopped",
+        "1–2 Tbsp rice flour, only if the sauce is too thin"
+      ],
+      "label": "On the side: to finish"
+    },
+    {
+      "items": [
+        "3 cups basmati or jasmine rice",
+        "4½ cups water",
+        "1½ tsp salt"
+      ],
+      "label": "On the side"
+    }
+  ],
+  "notes": "A mild Vietnamese coconut curry (cà ri chay) with potatoes, sweet potato, brinjal and mushrooms, scented with lemongrass and finished with lime and coriander. Vegan, and gluten free if the soy sauce, curry powder and stock are: check the labels. January 2027.",
+  "photos": [],
+  "pot": "Falkirk No. 8B flat-bottom",
+  "serves": "6–8",
+  "steps": [
+    "Get everything ready. Peel the potatoes, carrots and sweet potato. Cut the potatoes and brinjal into 4 cm chunks, the carrots into thick chunks and the sweet potato a bit bigger, about 5 cm, because it softens fastest. Slice the onions and one pack of mushrooms. Leave the other pack whole.",
+    "Prepare the lemongrass. Trim the ends, pull off the dry outer leaves and cut each stalk in half. Bruise the pieces with the back of a knife so the flavour comes out, but keep them whole so you can find them later.",
+    "Mix the sauce. Whisk the coconut milk, stock, soy sauce, brown sugar and salt in a jug until smooth.",
+    "Fry the onions. Heat the oil in the pot over medium coals and fry the onions for about 10 minutes, until soft and golden.",
+    "Build the flavour. Add the sliced mushrooms, garlic, ginger and lemongrass and fry for 3 minutes. Stir in the curry powder for 30 seconds, until it smells lekker. Keep it moving, because curry powder burns quickly. Add a splash of the sauce and scrape the bottom clean.",
+    "Pack the layers. Potatoes and carrots first, then the sweet potato, then the brinjal on top.",
+    "Add the sauce and simmer. Pour the sauce over slowly so the layers stay put. Lid on, low coals, and simmer gently for 40 to 45 minutes, until a knife slides easily into the potatoes. Moenie roer nie!",
+    "Start the rice about 15 minutes before the end of the simmer. Rinse it, boil it with the water and salt, then cover and cook on low for 12 to 15 minutes. Let it stand for 5 minutes and fluff it with a fork.",
+    "Add the whole mushrooms and green beans on top. Lid back on for 10 to 15 minutes, until the beans are tender.",
+    "Check the sauce. If it is too thin, take out a few chunks of sweet potato, mash them and stir them back in gently. If it still isn't thick enough, mix 1 Tbsp rice flour with 3 Tbsp cold water until smooth, stir it in gently and simmer for 3 to 5 minutes. Repeat once if it needs it. Don't use packet soup, because it often has wheat.",
+    "Finish and serve. Take out the lemongrass and stir in the lime juice. Taste, and add up to 1 Tbsp more soy sauce or a little salt if it needs it. Scatter the coriander over and serve on the rice."
+  ],
+  "title": "Viet Nam-Nom-Nom Potjie",
+  "updatedAt": 1798801367000
+}
